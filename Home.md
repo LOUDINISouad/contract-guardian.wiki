@@ -1,7 +1,12 @@
 ## Welcome to the contract-guardian wiki!
 
 _Alchemy_ is a platform that provides Ethereum developers with access to a variety of tools and services, including a hosted RPC endpoint. 
+
 _An RPC endpoint_, or Remote Procedure Call endpoint, is a way for applications to communicate with an Ethereum blockchain. It allows applications to send requests to the blockchain and receive responses, such as block data, transaction information, and account balances.
+
+
+_Etherscan_ is a powerful tool for navigating the Ethereum blockchain. It can be described as a block explorer and analytics platform, providing various functionalities to explore and interact with the blockchain's data. 
+
 ## Installation: 
 * To install python ,Visit this website[Here](https://www.python.org/downloads/)
 * you need to add the Python executable path to your system's PATH environment variable. This allows you to execute Python commands from any directory without specifying the full path to the Python executable.
