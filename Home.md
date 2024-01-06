@@ -1,5 +1,7 @@
 ## Welcome to the contract-guardian wiki!
-
+## Introduction : 
+Welcome to Contract Guardian, a cutting-edge tool utilizing machine learning to automatically classify smart contracts as safe or potentially malicious. This GitHub wiki is your guide to understanding the key concepts behind the tool's analyzer. 
+## Essential Concepts :  
 _Alchemy_ is a platform that provides Ethereum developers with access to a variety of tools and services, including a hosted RPC endpoint. 
 
 _An RPC endpoint_, or Remote Procedure Call endpoint, is a way for applications to communicate with an Ethereum blockchain. It allows applications to send requests to the blockchain and receive responses, such as block data, transaction information, and account balances.
