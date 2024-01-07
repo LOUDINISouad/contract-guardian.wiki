@@ -9,7 +9,10 @@ _An RPC endpoint_, or Remote Procedure Call endpoint, is a way for applications 
 
 _Etherscan_ is a powerful tool for navigating the Ethereum blockchain. It can be described as a block explorer and analytics platform, providing various functionalities to explore and interact with the blockchain's data. 
 
+_Scikit-Learn,_ also known as sklearn is a python library to implement machine learning models and statistical modelling. Through scikit-learn, we can implement various machine learning models for regression, classification, clustering, and statistical tools for analyzing these models.
+
 _Tiktoken _is a Python library developed by Explosion AI, the same team behind the popular NLP library spaCy. Tiktoken is designed to be fast, efficient, and easy to use when it comes to tokenizing text and managing tokenized data.
+
 
 ## Installation: 
 * To install python ,Visit this website[Here](https://www.python.org/downloads/)
