@@ -23,7 +23,13 @@ In logistic regression, theta (θ) represents a vector of parameters that the mo
 `Y = βο + βι· Χ + €`
 Here:
 • Y is the dependent variable,
+
 • X is the independent variable,
+
 •Bo is the intercept (the value of Y when X is Zero
+
 •B₁ is the regression coefficient for the independent variable X,
-•€ is the error term.
+
+•€ is the error term. 
+
+* The coefficients Bo and B₁ are estimated from the data during the model training process. The goal of linear regression is to find the values of Bo and B₁ that minimize the sum of squared differences between the predicted values and the actual values of the dependent variable.* 
