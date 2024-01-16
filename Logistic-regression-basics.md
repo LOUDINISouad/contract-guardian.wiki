@@ -18,6 +18,11 @@ It maps any real-valued input to a value between 0 and 1, making it useful for m
 ### theta (θ): 
 In logistic regression, theta (θ) represents a vector of parameters that the model learns during training. These parameters play a crucial role in determining the decision boundary between classes and ultimately making predictions.
 
+During the training process, the goal is to find the values of theta that minimize a cost function. This is typically done using optimization algorithms like gradient descent. The cost function measures the difference between the predicted outputs and the actual labels in the training data.
+
+So, in the context of your code, 'theta" is a vector containing the coefficients for each feature in your dataset. The gradient_descent function updates the values of "theta" during each iteration to minimize the cost function and improve the model's predictive accuracy.
+
+
 ### the regression coefficient:
  In the context of linear regression, the regression coefficient refers to the coefficients **(weights)** assigned to the independent variables in the regression equation. In a simple linear regression, with one independent variable X and one dependent variable Y, the linear regression equation takes the form: In the context of linear regression, the regression coefficient refers to the coefficients (weights) assigned to the independent variables in the regression equation. In a simple linear regression, with one independent variable X and one dependent variable Y, the linear regression equation takes the form:
 `Y = βο + βι· Χ + €`
