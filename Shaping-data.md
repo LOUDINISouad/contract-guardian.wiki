@@ -1,3 +1,3 @@
-_**Padding **_:This is the most common approach. Choose a maximum sequence length (e.g., the average or 95th percentile of your token array sizes). Pad shorter arrays with a special token (e.g., <PAD>) to reach the fixed length. OpenAI tokenizers often have built-in padding options.
+_**Padding**_ This is the most common approach. Choose a maximum sequence length (e.g., the average or 95th percentile of your token array sizes). Pad shorter arrays with a special token (e.g., <PAD>) to reach the fixed length. OpenAI tokenizers often have built-in padding options.
 
  _**DataFrame**_ is a 2-dimensional labeled data structure with columns of potentially different types. You can think of it like a spreadsheet or SQL table, or a dict of Series objects. It is generally the most commonly used pandas object.
